@@ -1,5 +1,3 @@
-![P2P Blockchain Network Analysis Tab](image.png)
-![P2P Blockchain Network Network Tab](image2.png)
 # P2P Blockchain Network Simulation
 
 A comprehensive peer-to-peer blockchain implementation with a Streamlit dashboard for educational purposes. This project demonstrates core blockchain concepts including mining, consensus algorithms, and distributed networking.
