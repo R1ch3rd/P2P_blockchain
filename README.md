@@ -1,3 +1,5 @@
+![P2P Blockchain Network Analysis Tab](image.png)
+![P2P Blockchain Network Network Tab](image2.png)
 # P2P Blockchain Network Simulation
 
 A comprehensive peer-to-peer blockchain implementation with a Streamlit dashboard for educational purposes. This project demonstrates core blockchain concepts including mining, consensus algorithms, and distributed networking.
@@ -90,6 +92,7 @@ The Streamlit dashboard provides four main tabs:
 - View all connected nodes and their status
 - Monitor network health and connectivity
 - See real-time node statistics
+![Description](assets/image2.png)
 
 #### ⛓️ Blockchain Tab
 - Examine the complete blockchain
@@ -105,6 +108,7 @@ The Streamlit dashboard provides four main tabs:
 - Compare chain lengths across nodes
 - Monitor consensus status
 - Analyze network topology
+![Description](assets/image.png)
 
 ### API Endpoints
 
